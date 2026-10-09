@@ -57,6 +57,13 @@
 		<h2>Education</h2>
 		<div class="education">
 			<div class="job-header">
+				<h3>Software Engineer</h3>
+				<span class="date">2026 – Present</span>
+			</div>
+			<p class="company">Latvia University of Life Sciences and Technologies</p>
+		</div>
+		<div class="education">
+			<div class="job-header">
 				<h3>Programming Technician</h3>
 				<span class="date">2022 – 2026</span>
 			</div>
