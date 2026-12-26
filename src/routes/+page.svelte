@@ -16,8 +16,12 @@
 	<section>
 		<h2>Profile</h2>
 		<p class="profile-text">
-			Full-stack Web3 developer with 3+ years of experience using Rust and TypeScript. Experienced
-			with Anchor, Axum, SvelteKit.
+			Software engineer with 3+ years of experience using Rust, TypeScript, and Python. Built Web3
+			platforms and developer tools. Currently exploring machine learning.
+		</p>
+		<p class="profile-text">
+			I like figuring out how things work and building software to solve problems I come across.
+			Most of my side projects start this way.
 		</p>
 	</section>
 	<!-- Experience -->
@@ -39,6 +43,39 @@
 	<!-- Portfolio Projects -->
 	<section>
 		<h2>Portfolio Projects</h2>
+		<div class="project">
+			<div class="project-header">
+				<h3>
+					<a href="https://github.com/adamducken/excra" target="_blank" rel="noopener noreferrer">
+						Excra
+					</a>
+				</h3>
+				<span class="date">2026 – Present</span>
+			</div>
+			<p class="description">
+				Built a CLI that lets coding agents check Rust APIs against the exact crate versions and
+				features a project uses. Given an import, Excra runs rustdoc locally and returns only the
+				requested items in Markdown. Agents can save tokens by narrowing results to a single
+				method’s signature, type bounds, and source links. Excra caches the full Markdown pages for
+				follow-up queries.
+			</p>
+		</div>
+		<div class="project">
+			<div class="project-header">
+				<h3>
+					<a href="https://github.com/adamducken/hevi" target="_blank" rel="noopener noreferrer">
+						Hevi
+					</a>
+				</h3>
+				<span class="date">2026 – Present</span>
+			</div>
+			<p class="description">
+				Forked Helix, a terminal editor written in Rust, to add Vim motions, operators, and text
+				objects. Users can switch between Vim and Helix keybindings without restarting the editor.
+				Built a docked file explorer with fuzzy search, live Git status, and language server
+				diagnostics. On Linux, it uses inotify to track changes in expanded directories.
+			</p>
+		</div>
 		<div class="project">
 			<div class="project-header">
 				<h3>EU ETS Web3 Platform</h3>
@@ -126,6 +163,9 @@
 		font-size: 19px;
 		text-align: justify;
 	}
+	.profile-text + .profile-text {
+		margin-top: 10px;
+	}
 	.job {
 		margin-bottom: 20px;
 	}
@@ -145,6 +185,11 @@
 	h3 {
 		font-size: 21px;
 		font-weight: 500;
+	}
+	h3 a {
+		color: inherit;
+		text-decoration: none;
+		cursor: pointer;
 	}
 	.date {
 		font-size: 18px;
